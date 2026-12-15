@@ -20,7 +20,6 @@ function settings {
 		"icon": { "path": "images/'${mode}'/VPN.png" }
 	},'
 
-    [[ $(bioutil -r) == *"Biometrics"* ]] && loginPassword="Touch ID & Password" || loginPassword="Login Password"
     [[ $(pmset -g ps) == *"InternalBattery"* ]] && battery="Battery" || battery="Energy"
     if [[ $(scutil --nc list | wc -l) -gt 1 ]]; then
         showVPN="${vpn}"
@@ -187,10 +186,10 @@ function settings {
 		"match": "Privacy & and Security"
 	},
 	{
-		"title": "${loginPassword}",
-		"subtitle": "System Settings → ${loginPassword}",
+		"title": "Touch ID & Password",
+		"subtitle": "System Settings → Touch ID & Password",
 		"arg": "x-apple.systempreferences:com.apple.Touch-ID-Settings.extension*TouchIDPasswordPrefs",
-		"icon": { "path": "images/${mode}/${loginPassword}.png" },
+		"icon": { "path": "images/${mode}/Touch ID & Password.png" },
 		"match": "Touch ID & and Login Password"
 	},
 	{
