@@ -629,13 +629,6 @@ function privacySecurity {
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
 	{
-		"title": "Full Disk Access",
-		"subtitle": "System Settings → Privacy & Security → Full Disk Access",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_AllFiles",
-		"icon": { "path": "images/${mode}/Privacy & Security.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
-	},
-	{
 		"title": "Home",
 		"subtitle": "System Settings → Privacy & Security → Home",
 		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_HomeKit",
@@ -672,18 +665,18 @@ function privacySecurity {
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
-	$(repeat $(( ( ${gridCols} - 9 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
+	$(repeat $(( ( ${gridCols} - 8 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
 	{
-		"title": "App Management",
-		"subtitle": "System Settings → Privacy & Security → App Management",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_AppBundles",
+		"title": "Accessibility",
+		"subtitle": "System Settings → Privacy & Security → Accessibility",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Location_Access_Report",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
 	{
-		"title": "Automation",
-		"subtitle": "System Settings → Privacy & Security → Automation",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Automation",
+		"title": "App Management",
+		"subtitle": "System Settings → Privacy & Security → App Management",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_AppBundles",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
@@ -709,23 +702,9 @@ function privacySecurity {
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
 	{
-		"title": "Device Control and Data Access",
-		"subtitle": "System Settings → Privacy & Security → Device Control and Data Access",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Accessibility",
-		"icon": { "path": "images/${mode}/Privacy & Security.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
-	},
-	{
 		"title": "Focus",
 		"subtitle": "System Settings → Privacy & Security → Focus",
 		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Focus",
-		"icon": { "path": "images/${mode}/Privacy & Security.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
-	},
-	{
-		"title": "Input Monitoring",
-		"subtitle": "System Settings → Privacy & Security → Input Monitoring",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_ListenEvent",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
@@ -752,6 +731,35 @@ function privacySecurity {
 		"match": "Motion & and Fitness"
 	},
 	{
+		"title": "Speech Recognition",
+		"subtitle": "System Settings → Privacy & Security → Speech Recognition",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_SpeechRecognition",
+		"icon": { "path": "images/${mode}/Privacy & Security.png" },
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
+	},
+	$(repeat $(( ( ${gridCols} - 10 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
+	{
+		"title": "Automation",
+		"subtitle": "System Settings → Privacy & Security → Automation",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Accessibility",
+		"icon": { "path": "images/${mode}/Privacy & Security.png" },
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
+	},
+	{
+		"title": "Full Disk Access",
+		"subtitle": "System Settings → Privacy & Security → Full Disk Access",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_AllFiles",
+		"icon": { "path": "images/${mode}/Privacy & Security.png" },
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
+	},
+	{
+		"title": "Input Monitoring",
+		"subtitle": "System Settings → Privacy & Security → Input Monitoring",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_ListenEvent",
+		"icon": { "path": "images/${mode}/Privacy & Security.png" },
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
+	},
+	{
 		"title": "Remote Desktop",
 		"subtitle": "System Settings → Privacy & Security → Remote Desktop",
 		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_RemoteDesktop",
@@ -767,13 +775,14 @@ function privacySecurity {
 		"match": "Screen & and System Audio Recording"
 	},
 	{
-		"title": "Speech Recognition",
-		"subtitle": "System Settings → Privacy & Security → Speech Recognition",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_SpeechRecognition",
+		"title": "System & App Protection Override",
+		"subtitle": "System Settings → Privacy & Security → Device Control and Data Access",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Accessibility",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } },
+		"match": "System & and App Protection Override Device Control and Data Access Accessibility"
 	},
-	$(repeat $(( ( ${gridCols} - 14 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
+	$(repeat $(( ( ${gridCols} - 6 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
 	{
 		"title": "Sensitive Content Warning",
 		"subtitle": "System Settings → Privacy & Security → Sensitive Content Warning",
