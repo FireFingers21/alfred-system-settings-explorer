@@ -21,6 +21,7 @@ function settings {
 	},'
 
     [[ $(pmset -g ps) == *"InternalBattery"* ]] && battery="Battery" || battery="Energy"
+    [[ $(defaults read com.apple.assistant.backedup "Enable Offline Mode For Apple Intelligence") == "0" ]] && siri="SiriAI" || siri="Siri"
     if [[ $(scutil --nc list | wc -l) -gt 1 ]]; then
         showVPN="${vpn}"
     else
@@ -113,8 +114,8 @@ function settings {
 		"title": "Siri",
 		"subtitle": "System Settings → Siri",
 		"arg": "x-apple.systempreferences:com.apple.Siri-Settings.extension",
-		"icon": { "path": "images/${mode}/Siri.png" },
-		"match": "Apple Intelligence & and Siri AI"
+		"icon": { "path": "images/${mode}/${siri}.png" },
+		"match": "Apple Intelligence & and Siri AI Language Extensions ChatGPT"
 	},
 	{
 		"title": "Desktop & Dock",
