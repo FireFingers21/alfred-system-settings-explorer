@@ -216,7 +216,7 @@ function settings {
 	{
 		"title": "iCloud",
 		"subtitle": "System Settings → iCloud",
-		"arg": "x-apple.systempreferences:com.apple.systempreferences.AppleIDSettings:icloud",
+		"arg": "x-apple.systempreferences:com.apple.systempreferences.AppleIDSettings?email/prefs/storage?root=APPLE_ACCOUNT&path=ICLOUD_SERVICE",
 		"icon": { "path": "images/${mode}/iCloud.png" }
 	},
 	{
