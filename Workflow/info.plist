@@ -512,7 +512,7 @@ Configure the [Hotkey](https://www.alfredapp.com/help/workflows/triggers/hotkey/
 				<true/>
 			</dict>
 			<key>description</key>
-			<string></string>
+			<string>Keyword for searching System Settings.</string>
 			<key>label</key>
 			<string>Explorer Keyword</string>
 			<key>type</key>
