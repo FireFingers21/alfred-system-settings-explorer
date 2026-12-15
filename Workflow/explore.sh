@@ -75,7 +75,7 @@ function settings {
 		"subtitle": "System Settings → ${battery}",
 		"arg": "x-apple.systempreferences:com.apple.Battery-Settings.extension*BatteryPreferences",
 		"icon": { "path": "images/${mode}/${battery}.png" },
-		"match": "Battery Energy Saver"
+		"match": "Battery Energy Saver Low Power Charge Charging Health Usage"
 	},
 	${spacerVPN}
 	$(repeat $(( ( ${gridCols} - 5 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
@@ -100,14 +100,14 @@ function settings {
 		"subtitle": "System Settings → Appearance",
 		"arg": "x-apple.systempreferences:com.apple.Appearance-Settings.extension",
 		"icon": { "path": "images/${mode}/Appearance.png" },
-		"match": "Appearance Dark Light"
+		"match": "Appearance Dark Light Liquid Glass Theme Sidebar Folder Icons Widget Clear Tinted Color Colour Scroll Bars"
 	},
 	{
 		"title": "Menu Bar",
 		"subtitle": "System Settings → Menu Bar",
 		"arg": "x-apple.systempreferences:com.apple.ControlCenter-Settings.extension*menubar",
 		"icon": { "path": "images/${mode}/Menu Bar.png" },
-		"match": "Control Center Centre Menu bar Menubar"
+		"match": "Control Center Centre Menu bar Menubar Live Activity Activities"
 	},
 	{
 		"title": "Siri",
@@ -121,14 +121,14 @@ function settings {
 		"subtitle": "System Settings → Desktop & Dock",
 		"arg": "x-apple.systempreferences:com.apple.Desktop-Settings.extension",
 		"icon": { "path": "images/${mode}/Desktop & Dock.png" },
-		"match": "Desktop & and Dock Stage Manager Mission Control Widgets Windows Default Web Browser Spaces Hot Corners"
+		"match": "Desktop & and Dock Stage Manager Mission Control Widgets Windows Tiling Default Web Browser Spaces Hot Corners"
 	},
 	{
 		"title": "Displays",
 		"subtitle": "System Settings → Displays",
 		"arg": "x-apple.systempreferences:com.apple.Displays-Settings.extension",
 		"icon": { "path": "images/${mode}/Displays.png" },
-		"match": "Displays Universal Control Sidecar"
+		"match": "Displays Universal Control Sidecar Screen"
 	},
 	{
 		"title": "Spotlight",
@@ -148,14 +148,15 @@ function settings {
 		"title": "Notifications",
 		"subtitle": "System Settings → Notifications",
 		"arg": "x-apple.systempreferences:com.apple.Notifications-Settings.extension",
-		"icon": { "path": "images/${mode}/Notifications.png" }
+		"icon": { "path": "images/${mode}/Notifications.png" },
+		"match": "Notifications iPhone"
 	},
 	{
 		"title": "Sound",
 		"subtitle": "System Settings → Sound",
 		"arg": "x-apple.systempreferences:com.apple.Sound-Settings.extension",
 		"icon": { "path": "images/${mode}/Sound.png" },
-		"match": "Sound AirPlay"
+		"match": "Sound AirPlay Volume Alerts Effects"
 	},
 	{
 		"title": "Focus",
@@ -167,7 +168,8 @@ function settings {
 		"title": "Screen Time",
 		"subtitle": "System Settings → Screen Time",
 		"arg": "x-apple.systempreferences:com.apple.Screen-Time-Settings.extension",
-		"icon": { "path": "images/${mode}/Screen Time.png" }
+		"icon": { "path": "images/${mode}/Screen Time.png" },
+		"match": "Screen Time App Website Communication Usage Limits Distance"
 	},
 	$(repeat $(( ( ${gridCols} - 4 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
 	{
@@ -197,7 +199,7 @@ function settings {
 		"subtitle": "System Settings → Users & Groups",
 		"arg": "x-apple.systempreferences:com.apple.Users-Groups-Settings.extension",
 		"icon": { "path": "images/${mode}/Users & Groups.png" },
-		"match": "Users & and Groups Administrator Account"
+		"match": "Users & and Groups Administrator Account Login Name Password"
 	},
 	$(repeat $(( ( ${gridCols} - 4 % ${gridCols} ) % ${gridCols} )) echo ${spacer})
 	{
@@ -232,7 +234,7 @@ function settings {
 		"subtitle": "System Settings → Keyboard",
 		"arg": "x-apple.systempreferences:com.apple.Keyboard-Settings.extension",
 		"icon": { "path": "images/${mode}/Keyboard.png" },
-		"match": "Keyboard Shortcuts Dictation"
+		"match": "Keyboard Shortcuts Dictation Language"
 	},
 	{
 		"title": "Mouse",
@@ -284,7 +286,8 @@ function general {
 		"subtitle": "System Settings → General → About",
 		"arg": "x-apple.systempreferences:com.apple.SystemProfiler.AboutExtension",
 		"icon": { "path": "images/${mode}/About.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"general"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"general"} } },
+		"match": "About Serial Number Memory Chip Legal Warranty Software Version Intel Apps"
 	},
 	{
 		"title": "Software Update",
@@ -315,7 +318,7 @@ function general {
 		"arg": "x-apple.systempreferences:com.apple.AirDrop-Handoff-Settings.extension",
 		"icon": { "path": "images/${mode}/Airdrop & Handoff.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"general"} } },
-		"match": "Airdrop & and Handoff AirPlay Continuity"
+		"match": "Airdrop & and Handoff AirPlay Continuity iPhone Mirroring Widgets"
 	},
 	{
 		"title": "Autofill & Passwords",
@@ -436,14 +439,16 @@ function accessibility {
 		"subtitle": "System Settings → Accessibility → Display",
 		"arg": "x-apple.systempreferences:com.apple.Accessibility-Settings.extension?Display",
 		"icon": { "path": "images/${mode}/Accessibility.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } },
+		"match": "Display Vision Text Size Shake Pointer Increase Reduce Contrast Transparency Invert Colours Colors Filters"
 	},
 	{
 		"title": "Motion",
 		"subtitle": "System Settings → Accessibility → Display",
 		"arg": "x-apple.systempreferences:com.apple.Accessibility-Settings.extension?Motion",
 		"icon": { "path": "images/${mode}/Accessibility.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } },
+		"match": "Motion Reduce Vehicle Cues Non-Blinking Cursor"
 	},
 	{
 		"title": "Read & Speak",
@@ -451,7 +456,7 @@ function accessibility {
 		"arg": "x-apple.systempreferences:com.apple.Accessibility-Settings.extension?SpokenContent",
 		"icon": { "path": "images/${mode}/Accessibility.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } },
-		"match": "Spoken Content Read & and Speak"
+		"match": "Spoken Content Read & and Speak Pronunciations Language"
 	},
 	{
 		"title": "Audio Descriptions",
@@ -480,7 +485,8 @@ function accessibility {
 		"subtitle": "System Settings → Accessibility → Pointer Control",
 		"arg": "x-apple.systempreferences:com.apple.Accessibility-Settings.extension?PointerControl",
 		"icon": { "path": "images/${mode}/Accessibility.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } },
+		"match": "Pointer Control Mouse Trackpad"
 	},
 	{
 		"title": "Switch Control",
@@ -502,7 +508,8 @@ function accessibility {
 		"subtitle": "System Settings → Accessibility → Audio",
 		"arg": "x-apple.systempreferences:com.apple.Accessibility-Settings.extension?Audio",
 		"icon": { "path": "images/${mode}/Accessibility.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"accessibility"} } },
+		"match": "Audio Background Sounds Headphone"
 	},
 	{
 		"title": "RTT",
@@ -794,7 +801,8 @@ function privacySecurity {
 		"subtitle": "System Settings → Privacy & Security → Apple Advertising",
 		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Advertising",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
-		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
+		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } },
+		"match": "Apple Advertising Ads"
 	},
 	{
 		"title": "Apple Intelligence Report",
