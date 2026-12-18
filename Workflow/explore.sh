@@ -582,7 +582,7 @@ function accessibility {
 EOB
 }
 function privacySecurity {
-    # Local Network/Blocked Contacts currently have no URL
+    # Local Network currently has no URL, Full Disk Access not working in 27.3
 
     spacer='{
 		"title": "",
@@ -670,7 +670,7 @@ function privacySecurity {
 	{
 		"title": "Accessibility",
 		"subtitle": "System Settings → Privacy & Security → Accessibility",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Location_Access_Report",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_AccessibilityApps",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
@@ -742,7 +742,7 @@ function privacySecurity {
 	{
 		"title": "Automation",
 		"subtitle": "System Settings → Privacy & Security → Automation",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Accessibility",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Automation",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
@@ -777,7 +777,7 @@ function privacySecurity {
 	},
 	{
 		"title": "System & App Protection Override",
-		"subtitle": "System Settings → Privacy & Security → Device Control and Data Access",
+		"subtitle": "System Settings → Privacy & Security → System & App Protection Override",
 		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Accessibility",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } },
@@ -794,7 +794,7 @@ function privacySecurity {
 	{
 		"title": "Blocked Contacts",
 		"subtitle": "System Settings → Privacy & Security → Blocked Contacts",
-		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Security",
+		"arg": "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension?Privacy_Blocklist",
 		"icon": { "path": "images/${mode}/Privacy & Security.png" },
 		"mods": { "shift": { "subtitle": "System Settings", "arg": "", "variables":{"nestedPane":"privacySecurity"} } }
 	},
